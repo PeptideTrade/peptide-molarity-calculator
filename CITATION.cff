@@ -6,8 +6,9 @@ authors: [{"name": "peptidetrade.net", "website": "https://peptidetrade.net/"}]
 version: "1.0.0"
 date-released: 2026-12-30
 license: "MIT"
+doi: "10.5281/zenodo.25795206"
 url: "https://peptidetrade.net/tools/molarity-calculator"
-repository-code: "https://github.com/peptidetrade-net/peptide-molarity-calculator"
-repository-artifact: "https://github.com/peptidetrade-net/peptide-molarity-calculator/releases/tag/v1.0.0"
+repository-code: "https://github.com/PeptideTrade/peptide-molarity-calculator"
+repository-artifact: "https://github.com/PeptideTrade/peptide-molarity-calculator/releases/tag/v1.0.0"
 abstract: "A dependency-free JavaScript module for research calculations. Converts mass and molar concentrations and checks dilution balances using exact rational arithmetic. Serial calculations account for onward transfers before calculating the original stock requirement."
 keywords: ["Molarity", "Peptides", "Mass concentration", "Dilution series"]

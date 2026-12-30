@@ -40,6 +40,8 @@ Use decimal strings to avoid prior floating-point rounding. Pass the exact ratio
 
 ## Citation and license
 
-peptidetrade.net (2026). *Peptide Molarity & Dilution Calculator* (Version 1.0.0) [Computer software]. [GitHub release](https://github.com/peptidetrade-net/peptide-molarity-calculator/releases/tag/v1.0.0). Machine-readable citation data is in [CITATION.cff](CITATION.cff).
+peptidetrade.net. (2026). *Peptide Molarity & Dilution Calculator* (Version 1.0.0) [Computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25795206](https://doi.org/10.5281/zenodo.25795206)
+
+[GitHub release](https://github.com/PeptideTrade/peptide-molarity-calculator/releases/tag/v1.0.0) · [Citation metadata](CITATION.cff)
 
 The [MIT License](LICENSE) covers the source, tests and documentation in this repository. PeptideTrade retains its trademark and logo rights. Linked websites and third-party material remain subject to their own terms.
